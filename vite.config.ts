@@ -58,6 +58,7 @@ export default defineConfig(() => {
           'blog-scaffolding-safety-checklist': path.resolve(__dirname, 'blog-scaffolding-safety-checklist.html'),
           'blog-shuttering-vs-shoring': path.resolve(__dirname, 'blog-shuttering-vs-shoring.html'),
           'blog-cuplock-scaffolding-advantages': path.resolve(__dirname, 'blog-cuplock-scaffolding-advantages.html'),
+          'blog-shuttering-material-on-rent': path.resolve(__dirname, 'blog-shuttering-material-on-rent.html'),
           admin: path.resolve(__dirname, 'admin.html'),
           'scaffolding-rental-coimbatore': path.resolve(__dirname, 'scaffolding-rental-coimbatore.html'),
           'scaffolding-rental-saravanampatti': path.resolve(__dirname, 'scaffolding-rental-saravanampatti.html'),
