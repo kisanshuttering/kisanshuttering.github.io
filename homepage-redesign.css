@@ -1,0 +1,85 @@
+/* Homepage industrial catalog redesign */
+.homepage-redesign{
+  --hp-bg:#F6F5F2;
+  --hp-white:#FFFFFF;
+  --hp-ink:#181A1C;
+  --hp-steel:#5A6068;
+  --hp-line:#D8D6D0;
+  --hp-accent:#D95D1E;
+  --hp-accent-dark:#B74712;
+  --hp-mono:"JetBrains Mono",monospace;
+  --hp-head:"Barlow Condensed","Arial Narrow",Impact,sans-serif;
+  background:var(--hp-bg)!important;
+  color:var(--hp-ink)!important;
+  font-family:Inter,"Plus Jakarta Sans",Arial,sans-serif!important;
+  font-size:16px;
+  line-height:1.55;
+}
+.homepage-redesign h1,.homepage-redesign h2,.homepage-redesign h3{font-family:var(--hp-head)!important;letter-spacing:.01em}
+.homepage-redesign h1{font-size:clamp(2.6rem,5.2vw,5.1rem)!important;line-height:.98!important;font-weight:800!important;text-transform:uppercase}
+.homepage-redesign h2{font-size:clamp(1.8rem,3vw,2.7rem)!important;line-height:1.06!important;font-weight:750!important}
+.homepage-redesign h3{font-size:1.32rem!important;line-height:1.15!important;font-weight:700!important}
+.homepage-redesign .font-mono,.homepage-redesign code,.homepage-redesign .font-mono a{font-family:var(--hp-mono)!important}
+.homepage-redesign .hp-utility{background:var(--hp-ink);color:#fff;border-bottom:1px solid #383a3d;font-size:.72rem;line-height:1.3}
+.homepage-redesign .hp-utility-inner{max-width:80rem;margin:auto;padding:.55rem 1rem;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.homepage-redesign .hp-coverage{font-weight:600;letter-spacing:.025em}
+.homepage-redesign .hp-coverage i{font-style:normal;color:#a8adb1;padding:0 .18rem}
+.homepage-redesign .hp-contact{display:flex;gap:1.15rem;white-space:nowrap;font-family:var(--hp-mono);font-size:.68rem}
+.homepage-redesign .hp-contact a{color:#fff;text-decoration:none}
+.homepage-redesign .hp-contact a:hover{color:var(--hp-accent)}
+.homepage-redesign .glass-nav{position:sticky;top:0;background:var(--hp-ink)!important;border-bottom:2px solid var(--hp-accent)!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;box-shadow:none!important}
+.homepage-redesign .glass-nav a{border-radius:2px!important}
+.homepage-redesign .glass-nav nav a{font-size:.76rem!important;text-transform:uppercase;letter-spacing:.07em}
+.homepage-redesign [class*="bg-[#121212]"],.homepage-redesign [class*="bg-[#1E1E1E]"],.homepage-redesign [class*="bg-[#1e1e1e]"]{background-color:var(--hp-ink)!important}
+.homepage-redesign [class*="text-[#FFC107]"],.homepage-redesign [class*="text-amber-500"]{color:var(--hp-steel)!important}
+.homepage-redesign [class*="bg-[#FFC107]"],.homepage-redesign [class*="bg-amber-500/15"]{background-color:#E9E7E1!important;color:var(--hp-ink)!important}
+.homepage-redesign [class*="border-[#FFC107]"]{border-color:var(--hp-line)!important}
+.homepage-redesign [class*="bg-[radial-gradient"]{background-image:none!important}
+.homepage-redesign .btn-primary,.homepage-redesign a.bg-green-600,.homepage-redesign [class*="lg:col-span-5"] a[href^="tel:"],.homepage-redesign [class*="lg:col-span-5"] a[href*="wa.me"]{background:var(--hp-accent)!important;color:#fff!important;border:1px solid var(--hp-accent-dark)!important;border-radius:3px!important;box-shadow:none!important}
+.homepage-redesign .btn-primary:hover,.homepage-redesign a.bg-green-600:hover,.homepage-redesign [class*="lg:col-span-5"] a[href^="tel:"]:hover,.homepage-redesign [class*="lg:col-span-5"] a[href*="wa.me"]:hover{background:var(--hp-accent-dark)!important;color:#fff!important;transform:translateY(-1px)}
+.homepage-redesign a.bg-white\/5,.homepage-redesign [class*="bg-white/5"]{background:#222528!important;border:1px solid #45494d!important;border-radius:3px!important;box-shadow:none!important}
+.homepage-redesign .bg-white{background:var(--hp-white)!important}
+.homepage-redesign [class*="bg-gray-50"]{background:var(--hp-bg)!important}
+.homepage-redesign [class*="border-gray-200"],.homepage-redesign [class*="border-white/"]{border-color:var(--hp-line)!important}
+.homepage-redesign [class*="text-gray-300"],.homepage-redesign [class*="text-gray-400"]{color:#C3C6C8!important}
+.homepage-redesign [class*="text-gray-500"],.homepage-redesign [class*="text-gray-600"],.homepage-redesign [class*="text-gray-700"],.homepage-redesign [class*="text-gray-800"],.homepage-redesign [class*="text-gray-900"]{color:var(--hp-steel)!important}
+.homepage-redesign [class*="bg-white/5"] [class*="text-gray-300"],.homepage-redesign [class*="bg-white/5"] [class*="text-gray-400"]{color:#C3C6C8!important}
+.homepage-redesign .rounded-lg,.homepage-redesign .rounded-xl,.homepage-redesign .rounded-2xl,.homepage-redesign .rounded-3xl{border-radius:3px!important}
+.homepage-redesign .shadow-sm,.homepage-redesign .shadow-lg,.homepage-redesign .shadow-xl,.homepage-redesign .shadow-2xl{box-shadow:none!important}
+.homepage-redesign .card-hover{border:1px solid var(--hp-line)!important;border-radius:3px!important;box-shadow:none!important;transition:border-color .15s ease,background-color .15s ease}
+.homepage-redesign .card-hover:hover{border-color:var(--hp-accent)!important;box-shadow:none!important;transform:none}
+.homepage-redesign .hp-stock-hero{margin:-1.5rem -1.5rem 1.35rem;overflow:hidden;background:#e9e7e1;border-bottom:1px solid #45494d}
+.homepage-redesign .hp-stock-hero img{display:block;width:100%;height:220px;object-fit:cover;object-position:center 48%}
+.homepage-redesign .hp-stock-hero figcaption{padding:.45rem .75rem;color:#c3c6c8;font:600 .62rem/1.3 var(--hp-mono);letter-spacing:.04em;text-transform:uppercase}
+.homepage-redesign .availability-notice{color:var(--hp-ink);background:#fff;border:1px solid var(--hp-line);border-left:3px solid var(--hp-accent);border-radius:3px}
+.homepage-redesign input,.homepage-redesign select,.homepage-redesign textarea{border:1px solid var(--hp-line)!important;border-radius:3px!important;background:#fff!important;color:var(--hp-ink)!important}
+.homepage-redesign input:focus,.homepage-redesign select:focus,.homepage-redesign textarea:focus{outline:2px solid var(--hp-accent)!important;outline-offset:1px;box-shadow:none!important}
+.homepage-redesign a:focus-visible,.homepage-redesign button:focus-visible{outline:2px solid var(--hp-accent)!important;outline-offset:3px}
+.homepage-redesign footer{background:var(--hp-ink)!important;border-top:2px solid var(--hp-accent)!important}
+.homepage-redesign #mobile-menu{background:var(--hp-ink)!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.homepage-redesign table{width:100%;border-collapse:collapse;background:#fff}
+.homepage-redesign th,.homepage-redesign td{padding:.85rem 1rem;border:1px solid var(--hp-line);text-align:left;vertical-align:top}
+.homepage-redesign th{background:#e9e7e1;color:var(--hp-ink);font:700 .78rem/1.3 var(--hp-mono);text-transform:uppercase}
+.homepage-redesign td{color:var(--hp-steel)}
+.homepage-redesign .hp-mobile-actions{display:none}
+@media(max-width:850px){
+  .homepage-redesign .hp-utility-inner{display:block;padding:.5rem .9rem}
+  .homepage-redesign .hp-coverage{display:block;white-space:nowrap;overflow:auto;padding-bottom:.25rem}
+  .homepage-redesign .hp-contact{display:flex;justify-content:space-between;margin-top:.35rem}
+}
+@media(max-width:640px){
+  .homepage-redesign h1{font-size:clamp(2.35rem,11vw,3.5rem)!important}
+  .homepage-redesign .hp-utility{font-size:.66rem}
+  .homepage-redesign .hp-contact{font-size:.62rem}
+  .homepage-redesign .hp-stock-hero img{height:170px}
+  .homepage-redesign .hp-mobile-actions{position:fixed;z-index:70;bottom:0;left:0;right:0;display:grid;grid-template-columns:1fr 1fr;gap:1px;padding-top:1px;background:var(--hp-line);border-top:1px solid #bebcb6}
+  .homepage-redesign .hp-mobile-actions a{display:flex;justify-content:center;align-items:center;min-height:52px;background:var(--hp-accent);color:#fff;text-decoration:none;font:700 .76rem/1 var(--hp-mono);text-transform:uppercase;letter-spacing:.035em}
+  .homepage-redesign .hp-mobile-actions a:first-child{background:var(--hp-ink)}
+  .homepage-redesign footer{padding-bottom:5rem!important}
+}
+@media(prefers-reduced-motion:reduce){.homepage-redesign *,.homepage-redesign *:before,.homepage-redesign *:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+.homepage-redesign .btn-primary:before{display:none!important;background:none!important}
+.homepage-redesign [class*="hover:text-[#FFC107]"]:hover{color:var(--hp-accent)!important}
+.homepage-redesign [aria-current="page"]{border-bottom:2px solid var(--hp-accent)!important;color:#fff!important}
+@media(max-width:640px){.homepage-redesign .hp-mobile-actions a{border-radius:0!important}}
