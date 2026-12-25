@@ -1,14 +1,36 @@
-/* Compact, expandable location links grouped by state */
-#state-location-links-footer{font-size:.75rem;line-height:1.45}
-#state-location-links-footer>span{margin-bottom:.65rem}
-#state-location-links-footer details{border-top:1px solid rgba(255,255,255,.12);padding:.45rem 0}
-#state-location-links-footer summary{display:flex;align-items:center;justify-content:space-between;gap:.6rem;cursor:pointer;list-style:none;color:#fff;font-weight:700;font-size:.72rem;text-transform:uppercase;letter-spacing:.045em}
+/* Expanded footer layout with a wide, state-grouped service directory */
+footer{padding-top:5rem!important;padding-bottom:2rem!important}
+footer>.max-w-7xl>.grid:first-child{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:start;column-gap:2rem;row-gap:3rem}
+footer>.max-w-7xl>.grid:first-child>div:nth-child(1){grid-column:1;grid-row:1}
+footer>.max-w-7xl>.grid:first-child>div:nth-child(2){grid-column:2;grid-row:1}
+footer>.max-w-7xl>.grid:first-child>div:nth-child(4){grid-column:3/5;grid-row:1}
+#state-location-links-footer{grid-column:1/-1;grid-row:2;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.35rem 1.25rem;padding:1.5rem;border:1px solid rgba(255,255,255,.1);border-radius:1rem;background:rgba(255,255,255,.025);font-size:.82rem;line-height:1.5}
+#state-location-links-footer>span{grid-column:1/-1;margin-bottom:.45rem;font-size:.75rem;letter-spacing:.15em}
+#state-location-links-footer details{min-width:0;border-top:1px solid rgba(255,255,255,.12);padding:.65rem 0}
+#state-location-links-footer summary{display:flex;align-items:center;justify-content:space-between;gap:.6rem;cursor:pointer;list-style:none;color:#fff;font-weight:700;font-size:.76rem;text-transform:uppercase;letter-spacing:.045em}
 #state-location-links-footer summary::-webkit-details-marker{display:none}
 #state-location-links-footer summary:after{content:"+";color:#ffc107;font-family:monospace;font-size:1rem}
 #state-location-links-footer details[open]>summary:after{content:"−"}
-#state-location-links-footer summary span{color:#ffc107;font:600 .65rem/1.2 "JetBrains Mono",monospace;white-space:nowrap}
-#state-location-links-footer .state-foot-links{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.12rem .65rem;margin:.4rem 0 .35rem;padding:0}
-#state-location-links-footer .state-foot-links a{display:block;color:#c3cbd0;text-decoration:none;font-size:.68rem;line-height:1.45}
+#state-location-links-footer summary span{color:#ffc107;font:600 .68rem/1.2 "JetBrains Mono",monospace;white-space:nowrap}
+#state-location-links-footer .state-foot-links{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.2rem .75rem;margin:.5rem 0 .35rem;padding:0}
+#state-location-links-footer .state-foot-links a{display:block;color:#c3cbd0;text-decoration:none;font-size:.74rem;line-height:1.5}
 #state-location-links-footer .state-foot-links a:hover{color:#ffc107;text-decoration:underline}
 #state-location-links-footer details details{margin-left:.35rem;border-top:1px solid rgba(255,255,255,.08)}
-#state-location-links-footer details details summary{font-size:.66rem;color:#e5e7e8;text-transform:none;letter-spacing:0}
+#state-location-links-footer details details summary{font-size:.7rem;color:#e5e7e8;text-transform:none;letter-spacing:0}
+footer>.max-w-7xl>.border-t{margin-top:2.5rem!important;padding-top:1.5rem!important}
+@media(max-width:1023px){
+  footer>.max-w-7xl>.grid:first-child{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:2rem;row-gap:2.5rem}
+  footer>.max-w-7xl>.grid:first-child>div:nth-child(1){grid-column:1;grid-row:1}
+  footer>.max-w-7xl>.grid:first-child>div:nth-child(2){grid-column:2;grid-row:1}
+  footer>.max-w-7xl>.grid:first-child>div:nth-child(4){grid-column:1/-1;grid-row:2}
+  #state-location-links-footer{grid-template-columns:repeat(2,minmax(0,1fr));grid-row:3}
+}
+@media(max-width:639px){
+  footer{padding-top:3.5rem!important}
+  footer>.max-w-7xl>.grid:first-child{grid-template-columns:minmax(0,1fr);row-gap:2rem}
+  footer>.max-w-7xl>.grid:first-child>div:nth-child(1),
+  footer>.max-w-7xl>.grid:first-child>div:nth-child(2),
+  footer>.max-w-7xl>.grid:first-child>div:nth-child(4){grid-column:1;grid-row:auto}
+  #state-location-links-footer{grid-template-columns:minmax(0,1fr);grid-row:auto;padding:1.1rem}
+  #state-location-links-footer>span{grid-column:1}
+}
