@@ -1,0 +1,14 @@
+/* Compact, expandable location links grouped by state */
+#state-location-links-footer{font-size:.75rem;line-height:1.45}
+#state-location-links-footer>span{margin-bottom:.65rem}
+#state-location-links-footer details{border-top:1px solid rgba(255,255,255,.12);padding:.45rem 0}
+#state-location-links-footer summary{display:flex;align-items:center;justify-content:space-between;gap:.6rem;cursor:pointer;list-style:none;color:#fff;font-weight:700;font-size:.72rem;text-transform:uppercase;letter-spacing:.045em}
+#state-location-links-footer summary::-webkit-details-marker{display:none}
+#state-location-links-footer summary:after{content:"+";color:#ffc107;font-family:monospace;font-size:1rem}
+#state-location-links-footer details[open]>summary:after{content:"−"}
+#state-location-links-footer summary span{color:#ffc107;font:600 .65rem/1.2 "JetBrains Mono",monospace;white-space:nowrap}
+#state-location-links-footer .state-foot-links{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.12rem .65rem;margin:.4rem 0 .35rem;padding:0}
+#state-location-links-footer .state-foot-links a{display:block;color:#c3cbd0;text-decoration:none;font-size:.68rem;line-height:1.45}
+#state-location-links-footer .state-foot-links a:hover{color:#ffc107;text-decoration:underline}
+#state-location-links-footer details details{margin-left:.35rem;border-top:1px solid rgba(255,255,255,.08)}
+#state-location-links-footer details details summary{font-size:.66rem;color:#e5e7e8;text-transform:none;letter-spacing:0}
